@@ -1,0 +1,6 @@
+{
+  "name": "StrataMet",
+  "description": "Real-time meteorological weather analyzer with multi-variable time-series charts, barometric tendency, dew point comfort diagnostics, and 7-day comparative data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
